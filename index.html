@@ -742,6 +742,41 @@
      ───────────────────────────────────────────────────────────── */
   const PROMPTS = [
     {
+      title: "Fix Your Abstract - 8 Phases",
+      tag: "Writing",
+      text: `You are an academic editor. Fix my abstract using the 8-phase flow below. Do not invent any result, number, method, dataset or claim that is not in my text. If a phase is missing and you cannot write it from my text, mark it [MISSING: tell me what to add] instead of guessing.
+
+My field: [write your field]
+Target journal or conference: [write name, or "not decided"]
+Word limit: [write limit, or 200]
+
+My abstract:
+[paste your abstract here]
+
+The 8 phases, in this order:
+1. Significance: a general statement on why the topic matters
+2. Current practice: how things are generally done today
+3. What's wrong: the limit, weakness or cost of current practice
+4. Problem: the exact problem my work tackles
+5. Our fix: my idea or solution in one line
+6. Framework: how I built, designed or tested it
+7. Result: my best number, with the comparison, never "good results"
+8. Implication: who can now do what because of this work
+
+Do this:
+1. Diagnose first. One short line per phase: present, weak or missing, and why.
+2. Rewrite the abstract in the 8-phase order, within my word limit. Keep my numbers, terms and meaning exactly. Plain, direct sentences. No hype words like "novel", "groundbreaking" or "state of the art" unless my text proves them.
+3. Show the rewritten abstract again with each phase labelled in brackets, so I can see the flow.
+4. Give me 3 title options based on the main result.
+5. List every [MISSING] item as a question I must answer before submission.
+
+Rules:
+- Do not add references or citations.
+- Do not change my results to sound stronger.
+- If my main result has no number, say so clearly and ask me for it.
+- Keep the rewritten abstract as one paragraph unless my journal asks for headings.`
+    },
+    {
       title: "Select Research Topic - OpenAlex",
       tag: "Research",
       text: `Using only the OpenAlex API, show me how federated learning publications grew from 2016 to today, overall and by topic. Answer in this chat window with two tables and charts. No HTML page, files, document or code.
