@@ -127,6 +127,7 @@
   .tab{
     appearance:none;border:none;background:transparent;cursor:pointer;
     flex:0 0 auto;
+    display:inline-flex;align-items:center;text-decoration:none;
     padding:9px 15px;border-radius:var(--radius-pill);
     font-family:inherit;font-size:13.5px;font-weight:500;letter-spacing:-.01em;
     color:var(--pewter);white-space:nowrap;
@@ -466,6 +467,7 @@
     <nav class="tabs" role="tablist" aria-label="Sections">
       <button class="tab" type="button" role="tab" id="tab-links"
               aria-selected="true" aria-controls="view-links" data-view="links">Links</button>
+      <a class="tab" href="sessions.html">1-to-1 Sessions</a>
       <button class="tab" type="button" role="tab" id="tab-scholarships"
               aria-selected="false" aria-controls="view-scholarships" data-view="scholarships">Scholarships</button>
       <button class="tab" type="button" role="tab" id="tab-prompts"
@@ -554,6 +556,13 @@
         featured: true → makes it the peach card (use on ONE only)
      ───────────────────────────────────────────────────────────── */
   const LINKS = [
+    {
+      icon: "star",
+      title: "1-to-1 Sessions with Dr Habib",
+      sub: "PhD, papers, scholarships · £75 / 60 min",
+      url: "https://habibullahmanzoor.github.io/MyLinks/sessions.html",
+      featured: true
+    },
     {
       icon: "file",
       title: "WisPaper",
@@ -1132,7 +1141,7 @@ If a number can't be retrieved, say so and leave it blank. Don't estimate. Don't
 
 
   /* ══════════════ TAB SWITCHING ══════════════ */
-  const tabs     = Array.from(document.querySelectorAll('.tab'));
+  const tabs     = Array.from(document.querySelectorAll('.tab[data-view]'));
   const views    = {
     links: document.getElementById('view-links'),
     scholarships: document.getElementById('view-scholarships'),
